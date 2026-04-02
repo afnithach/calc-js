@@ -1,2 +1,2 @@
-# calc-js
+# cCalculator_JS
 JavaScript project
